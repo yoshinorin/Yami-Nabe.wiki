@@ -13,3 +13,11 @@ if(File.Exists(path))
     }
 }
 ```
+## Private リフレクション
+```cs
+public void A<T>(T a)
+{
+  var x = a.GetType().GetFields(System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance);
+  var y = a.GetType().GetProperties(System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance);
+}
+```
