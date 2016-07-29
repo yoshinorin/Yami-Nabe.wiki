@@ -37,3 +37,50 @@ public void A<T>(T a)
         }
     }
 ``` 
+
+## WPFセマフォ
+```cs
+    /// <summary>
+    /// App.xaml の相互作用ロジック
+    /// </summary>
+    public partial class App : Application
+    {
+        private string semaphoName = System.IO.Path.GetFileNameWithoutExtension(@System.Reflection.Assembly.GetExecutingAssembly().Location);
+        private System.Threading.Semaphore semaphore;
+        private bool IsNewInstance;
+
+        protected override void OnStartup (StartupEventArgs e)
+        {
+            try
+            {
+                semaphore = new System.Threading.Semaphore(1, 1, semaphoName, out IsNewInstance);
+                if (!IsNewInstance)
+                {
+                    MessageBox.Show("既に起動しています。");
+                    this.Shutdown();
+                    return;
+                }
+                semaphore.WaitOne();
+            }
+            catch
+            {
+                if (IsNewInstance)
+                {
+                    this.semaphore.Release();
+                    this.semaphore.Dispose();
+                }
+            }
+        }
+
+        protected override void OnExit (ExitEventArgs e)
+        {
+            base.OnExit(e);
+            if (IsNewInstance)
+            {
+                this.semaphore.Release();
+            }
+            this.semaphore.Dispose();
+        }
+    }
+```
+
