@@ -17,8 +17,8 @@ var_dump(DB::getQueryLog());
 ### composer
 ```json
 	"require-dev": {
-		"phpunit/phpunit": "~4.3",
-		"mockery/mockery": "~0.9",
+		"phpunit/phpunit": "~4.*",
+		"mockery/mockery": "~0.*",
 	}
 ```
 
@@ -42,7 +42,7 @@ var_dump(DB::getQueryLog());
 ### サンプル
 ```php
 <?php
-
+//TestCaseを継承する
 class ExampleTest extends TestCase
 {
 	public function testA()
