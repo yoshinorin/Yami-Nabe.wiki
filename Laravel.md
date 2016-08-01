@@ -12,3 +12,8 @@ exit();
 DB::enableQueryLog();
 var_dump(DB::getQueryLog());
 ```
+
+## PHPUnit
+```php
+./vendor/bin/phpunit
+```
