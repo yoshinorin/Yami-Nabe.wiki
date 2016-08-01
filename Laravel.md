@@ -38,3 +38,44 @@ var_dump(DB::getQueryLog());
 ```php
 ./vendor/bin/phpunit app/tests/exapmle/ExampleTest.php
 ``` 
+
+### サンプル
+```php
+<?php
+
+class ExampleTest extends TestCase
+{
+	public function testA()
+	{
+		$this->assertEquals(1,1);
+	}
+	
+	public function testB()
+	{
+		$this->assertEquals(1,2);
+	}
+}
+
+```
+### 結果
+```php
+./vendor/bin/phpunit app/tests/exapmle/ExampleTest.php
+```
+
+```sh
+PHPUnit 4.8.23 by Sebastian Bergmann and contributors.
+
+.F
+
+Time: 247 ms, Memory: 18.00Mb
+
+There was 1 failure:
+
+1) ExampleTest::testB
+Failed asserting that 2 matches expected 1.
+
+/app/tests/exapmle/ExampleTest.php:8
+
+FAILURES!
+Tests: 2, Assertions: 2, Failures: 1.
+```
