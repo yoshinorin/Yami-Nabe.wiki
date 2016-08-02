@@ -19,6 +19,8 @@ var_dump(DB::getQueryLog());
 
 `app/config/testing/database.php`
 
+`.env.local.php`
+
 ```php
 <?php
 
@@ -28,7 +30,7 @@ return array(
 	'connections' => array(
 		'mysql' => array(
 			'driver'    => 'mysql',
-			'host'      => '***.***.***.***',
+			'host'      => '***.***.***.***', //ローカルでやる場合は127.0.0.1でないとだめ
 			'port'      => '****',
 			'database'  => '****',
 			'username'  => '********',
