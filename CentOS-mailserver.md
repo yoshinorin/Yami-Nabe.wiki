@@ -1,0 +1,9 @@
+https://atlas.hashicorp.com/bento/boxes/centos-7.2
+
+```sh
+vagrant init bento/centos-7.2;
+```
+
+```sh
+vagrant up --provider virtualb
+```
