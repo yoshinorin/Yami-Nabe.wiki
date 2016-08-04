@@ -41,3 +41,9 @@ find ディレクトリのパス -type f -name "ファイル名" | xargs grep "�
 ```sh
 ls ディレクトリパス | wc -w
 ```
+
+# ポート
+```sh
+//Listen一覧
+ss -t -l -n
+```
