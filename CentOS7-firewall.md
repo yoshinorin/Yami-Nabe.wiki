@@ -11,6 +11,16 @@ systemctl stop firewalld
 firewall-cmd --list-service
 ```
 
+## 自動起動
+```sh
+//有効かどうか確認
+systemctl is-enabled firewalld
+//有効にする
+systemctl enable firewalld
+//無効にする
+systemctl disable firewalld
+``` 
+
 ## 許可一覧
 ```sh
 firewall-cmd --list-all オプション
