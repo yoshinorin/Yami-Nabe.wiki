@@ -17,13 +17,3 @@ sudu yum update
 
 Port *****
 ```
-## ファイアーウォール
-
-```sh
-systemctl status firewalld
-systemctl start firewalld
-systemctl stop firewalld
-
-//設定確認
-firewall-cmd --list-service
-```
