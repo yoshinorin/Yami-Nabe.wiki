@@ -2,7 +2,16 @@
 # ファイアウォール
 CentOS7から iptablesは使わないらしい
 
-//許可一覧
+```sh
+systemctl status firewalld
+systemctl start firewalld
+systemctl stop firewalld
+
+//設定確認
+firewall-cmd --list-service
+```
+
+## 許可一覧
 ```sh
 firewall-cmd --list-all オプション
 
@@ -17,7 +26,6 @@ public (default, active)
   rich rules:
 
 ```
-
 
 ```sh
 //許可ポート一覧
