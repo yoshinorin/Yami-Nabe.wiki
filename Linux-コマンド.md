@@ -47,3 +47,11 @@ ls ディレクトリパス | wc -w
 //Listen一覧
 ss -t -l -n
 ```
+
+# ユーザー関連
+---
+
+## 一覧
+```sh
+cat /etc/passwd|sed -e 's/:.*//g'
+```
