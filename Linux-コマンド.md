@@ -42,6 +42,11 @@ find ディレクトリのパス -type f -name "ファイル名" | xargs grep "�
 ls ディレクトリパス | wc -w
 ```
 
+## ディレクトリ内のファイル全部消す
+```sh
+echo *|xargs rm
+```
+
 # ポート
 ```sh
 //Listen一覧
