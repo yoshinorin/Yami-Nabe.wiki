@@ -20,7 +20,7 @@ alias_database = hash:/etc/postfix/p_aliases
 
 postalias コマンド実行
 ```sh
-postalias /etc/aliases
+postalias /etc/postfix/p_aliases
 ```
 
 postfixに通知
