@@ -47,11 +47,16 @@ ls ディレクトリパス | wc -w
 echo *|xargs rm
 ```
 
-# tar
+# targz
 ---
 
 ```sh
 tar cvzf targzのファイル名 ディレクトリ
+```
+## 中身見る
+
+```sh
+less targzファイル
 ```
 
 # ポート
