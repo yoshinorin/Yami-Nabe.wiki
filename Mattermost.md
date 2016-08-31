@@ -33,6 +33,8 @@ vi /etc/postgresql/9.5/main/postgresql.conf
 //ポスグレ再起動
 sudo /etc/init.d/postgresql reload
 
+peer認証をmd5
+
 //
 psql --host=10.10.10.1 --dbname=mattermost --username=mmuser --password
 
