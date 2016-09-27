@@ -72,3 +72,9 @@ ss -t -l -n
 ```sh
 cat /etc/passwd|sed -e 's/:.*//g'
 ```
+
+# SSH
+
+```sh
+ssh -i キー ホスト名
+```
