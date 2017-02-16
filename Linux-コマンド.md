@@ -63,6 +63,15 @@ less targzファイル
 ```sh
 //Listen一覧
 ss -t -l -n
+
+//特定使用中プロセス
+lsof -i:80
+```
+
+# パフォマ
+```sh
+top
+ps auxww
 ```
 
 # ユーザー関連
